@@ -1,0 +1,219 @@
+:host {
+  --bg: #0d0905;
+  --surface: #160e07;
+  --primary: #c8832a;
+  --primary-light: #e8a84a;
+  --text: #f0e6d3;
+  --text-muted: #8a7868;
+  --border: #251809;
+  display: block;
+}
+
+// ── HERO ────────────────────────────────────────────────
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: calc(100vh - 68px);
+  padding: 5rem 5rem;
+  gap: 3rem;
+  background: var(--bg);
+}
+
+.hero-content {
+  max-width: 560px;
+
+  .eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+    opacity: 0.85;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.2rem;
+    line-height: 1.12;
+    color: var(--text);
+    margin-bottom: 1.5rem;
+
+    em {
+      color: var(--primary);
+      font-style: italic;
+    }
+  }
+
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    line-height: 1.75;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+}
+
+// ── VISUAL ──────────────────────────────────────────────
+.hero-visual {
+  position: relative;
+  width: 360px;
+  height: 360px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(200, 131, 42, 0.15);
+  animation: spin linear infinite;
+
+  &.ring-1 {
+    width: 200px;
+    height: 200px;
+    animation-duration: 18s;
+  }
+  &.ring-2 {
+    width: 290px;
+    height: 290px;
+    border-color: rgba(200, 131, 42, 0.09);
+    animation-duration: 28s;
+    animation-direction: reverse;
+  }
+  &.ring-3 {
+    width: 360px;
+    height: 360px;
+    border-color: rgba(200, 131, 42, 0.05);
+    animation-duration: 40s;
+  }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.glow {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200, 131, 42, 0.22) 0%, transparent 70%);
+}
+
+.cup {
+  font-size: 7rem;
+  position: relative;
+  animation: float 4s ease-in-out infinite;
+  filter: drop-shadow(0 0 30px rgba(200, 131, 42, 0.3));
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-16px); }
+}
+
+// ── BUTTONS ─────────────────────────────────────────────
+.btn-primary {
+  display: inline-block;
+  padding: 0.85rem 2rem;
+  background: var(--primary);
+  color: #0d0905;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background 0.3s;
+
+  &:hover {
+    background: var(--primary-light);
+  }
+}
+
+.btn-ghost {
+  display: inline-block;
+  padding: 0.85rem 2rem;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: all 0.3s;
+
+  &:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+}
+
+// ── FEATURES ────────────────────────────────────────────
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+
+  .feature {
+    padding: 3rem 2.5rem;
+    border-right: 1px solid var(--border);
+    transition: background 0.3s;
+
+    &:last-child { border-right: none; }
+    &:hover { background: var(--surface); }
+
+    .icon {
+      font-size: 1.8rem;
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      line-height: 1.65;
+    }
+  }
+}
+
+// ── QUOTE STRIP ─────────────────────────────────────────
+.quote-strip {
+  border-top: 1px solid var(--border);
+  padding: 3rem 5rem;
+  background: var(--surface);
+
+  blockquote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-style: italic;
+    color: var(--text-muted);
+    text-align: center;
+
+    cite {
+      display: block;
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-style: normal;
+      color: var(--primary);
+      opacity: 0.7;
+    }
+  }
+}

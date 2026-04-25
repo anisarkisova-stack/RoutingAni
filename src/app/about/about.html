@@ -1,0 +1,64 @@
+<div class="about-page">
+
+  <!-- HERO -->
+  <section class="about-hero">
+    <div class="about-text">
+      <p class="eyebrow">Our Story</p>
+      <h1>Born from a love<br><em>of the ritual</em></h1>
+      <p>
+        Brewed started in a tiny apartment in Vake with a hand grinder, a
+        moka pot, and an obsession with finding the perfect cup. What began
+        as a weekend ritual grew into a mission — to bring honest specialty
+        coffee to Tbilisi with craft and warmth.
+      </p>
+      <p>
+        We opened our doors in 2018. Today we're still guided by the same
+        belief: a great cup of coffee can change your whole morning.
+      </p>
+    </div>
+
+    <div class="stats-column">
+      @for (stat of stats; track stat.label) {
+        <div class="stat">
+          <span class="stat-number">{{ stat.number }}</span>
+          <span class="stat-label">{{ stat.label }}</span>
+        </div>
+      }
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="values">
+    <p class="eyebrow">What we stand for</p>
+    <div class="values-grid">
+      @for (v of values; track v.title) {
+        <div class="value-card">
+          <span class="v-icon">{{ v.icon }}</span>
+          <h3>{{ v.title }}</h3>
+          <p>{{ v.text }}</p>
+        </div>
+      }
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit">
+    <p class="eyebrow">Find us</p>
+    <h2>Come visit</h2>
+    <div class="visit-grid">
+      <div class="visit-item">
+        <p class="v-label">Address</p>
+        <p>12 Rustaveli Ave<br>Tbilisi, Georgia</p>
+      </div>
+      <div class="visit-item">
+        <p class="v-label">Hours</p>
+        <p>Mon – Fri &nbsp;8:00 – 21:00<br>Sat – Sun &nbsp;9:00 – 22:00</p>
+      </div>
+      <div class="visit-item">
+        <p class="v-label">Contact</p>
+        <p>hello&#64;brewed.ge<br>+995 555 123 456</p>
+      </div>
+    </div>
+  </section>
+
+</div>

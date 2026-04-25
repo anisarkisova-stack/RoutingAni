@@ -1,0 +1,170 @@
+:host {
+  --bg: #0d0905;
+  --surface: #160e07;
+  --primary: #c8832a;
+  --primary-light: #e8a84a;
+  --text: #f0e6d3;
+  --text-muted: #8a7868;
+  --border: #251809;
+  display: block;
+  background: var(--bg);
+}
+
+.about-page {
+  padding: 0;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 1.2rem;
+  opacity: 0.85;
+}
+
+// ── HERO ─────────────────────────────────────────────────
+.about-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5rem 5rem;
+  gap: 5rem;
+  min-height: 60vh;
+  border-bottom: 1px solid var(--border);
+
+  .about-text {
+    max-width: 560px;
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      line-height: 1.15;
+      color: var(--text);
+      margin-bottom: 1.75rem;
+
+      em {
+        color: var(--primary);
+        font-style: italic;
+      }
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+
+      &:last-child { margin-bottom: 0; }
+    }
+  }
+
+  .stats-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    flex-shrink: 0;
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+
+    .stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 0.3rem;
+    }
+  }
+}
+
+// ── VALUES ───────────────────────────────────────────────
+.values {
+  padding: 5rem 5rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 0.5rem;
+  }
+
+  .value-card {
+    padding: 2rem;
+    border: 1px solid var(--border);
+    transition: border-color 0.3s, background 0.3s;
+
+    &:hover {
+      border-color: var(--primary);
+      background: rgba(200, 131, 42, 0.04);
+    }
+
+    .v-icon {
+      font-size: 1.8rem;
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--text);
+      margin-bottom: 0.6rem;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      line-height: 1.65;
+    }
+  }
+}
+
+// ── VISIT ────────────────────────────────────────────────
+.visit {
+  padding: 5rem 5rem;
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-style: italic;
+    color: var(--text);
+    margin-bottom: 2.5rem;
+  }
+
+  .visit-grid {
+    display: flex;
+    gap: 5rem;
+  }
+
+  .visit-item {
+    .v-label {
+      font-size: 0.7rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 0.6rem;
+      opacity: 0.85;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+  }
+}

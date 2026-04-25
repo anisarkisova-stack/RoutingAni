@@ -1,0 +1,31 @@
+<div class="menu-page">
+  <header class="menu-header">
+    <p class="eyebrow">Seasonal &middot; Specialty</p>
+    <h1>Our Menu</h1>
+    <p class="subtitle">All espresso drinks use our house single-origin blend, roasted weekly.</p>
+  </header>
+
+  <div class="menu-grid">
+    @for (section of menuData; track section.category) {
+      <div class="menu-section">
+        <h2 class="category-title">{{ section.category }}</h2>
+        <ul class="item-list">
+          @for (item of section.items; track item.name) {
+            <li class="menu-item">
+              <div class="item-info">
+                <div class="name-row">
+                  <span class="item-name">{{ item.name }}</span>
+                  @if (item.tag) {
+                    <span class="tag">{{ item.tag }}</span>
+                  }
+                </div>
+                <p class="item-desc">{{ item.description }}</p>
+              </div>
+              <span class="item-price">{{ item.price }}</span>
+            </li>
+          }
+        </ul>
+      </div>
+    }
+  </div>
+</div>

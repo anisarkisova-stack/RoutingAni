@@ -1,0 +1,135 @@
+:host {
+  --bg: #0d0905;
+  --surface: #160e07;
+  --primary: #c8832a;
+  --primary-light: #e8a84a;
+  --text: #f0e6d3;
+  --text-muted: #8a7868;
+  --border: #251809;
+  display: block;
+  background: var(--bg);
+}
+
+// ── PAGE WRAPPER ─────────────────────────────────────────
+.menu-page {
+  padding: 4rem 5rem 6rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+// ── HEADER ───────────────────────────────────────────────
+.menu-header {
+  text-align: center;
+  margin-bottom: 4.5rem;
+
+  .eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 1rem;
+    opacity: 0.85;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    color: var(--text);
+    margin-bottom: 1rem;
+  }
+
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+}
+
+// ── GRID ─────────────────────────────────────────────────
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 3.5rem 3rem;
+}
+
+// ── SECTION ──────────────────────────────────────────────
+.menu-section {
+  .category-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    font-style: italic;
+    color: var(--primary);
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 1.5rem;
+  }
+}
+
+// ── ITEMS ────────────────────────────────────────────────
+.item-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 0.75rem;
+  border-bottom: 1px solid transparent;
+  transition: background 0.25s, border-color 0.25s;
+  cursor: default;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:hover {
+    background: var(--surface);
+    border-color: var(--border);
+  }
+
+  .item-info {
+    flex: 1;
+
+    .name-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .item-name {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .tag {
+      font-size: 0.6rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      background: rgba(200, 131, 42, 0.12);
+      color: var(--primary);
+      border: 1px solid rgba(200, 131, 42, 0.25);
+    }
+
+    .item-desc {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      line-height: 1.55;
+    }
+  }
+
+  .item-price {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    padding-top: 1px;
+  }
+}
