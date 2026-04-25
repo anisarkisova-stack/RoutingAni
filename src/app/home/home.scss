@@ -9,7 +9,6 @@
   display: block;
 }
 
-// ── HERO ────────────────────────────────────────────────
 .hero {
   display: flex;
   align-items: center;
@@ -59,7 +58,6 @@
   }
 }
 
-// ── VISUAL ──────────────────────────────────────────────
 .hero-visual {
   position: relative;
   width: 360px;
@@ -121,7 +119,6 @@
   50%       { transform: translateY(-16px); }
 }
 
-// ── BUTTONS ─────────────────────────────────────────────
 .btn-primary {
   display: inline-block;
   padding: 0.85rem 2rem;
@@ -156,7 +153,6 @@
   }
 }
 
-// ── FEATURES ────────────────────────────────────────────
 .features {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -192,7 +188,6 @@
   }
 }
 
-// ── QUOTE STRIP ─────────────────────────────────────────
 .quote-strip {
   border-top: 1px solid var(--border);
   padding: 3rem 5rem;
